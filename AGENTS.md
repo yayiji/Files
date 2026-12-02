@@ -9,7 +9,7 @@
 
 ## Purpose
 
-- Store books and videos for other projects.
+- Store books and videos for demos in other projects.
 - Store videos in `clips-20mb/`.
 - Store video metadata in root-level `videos.json`.
 
