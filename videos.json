@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "videos": [
+    {
+      "id": "01-game-of-thrones.mp4",
+      "title": "01-game-of-thrones",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/yayiji/Files@main/clips-20mb/01-game-of-thrones.mp4",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/yayiji/Files@main/clips-20mb/covers/01-game-of-thrones.mp4.jpg",
+      "durationSeconds": 154.109,
+      "width": 1920,
+      "height": 1080,
+      "sizeBytes": 18227247,
+      "videoCodec": "h264",
+      "hasAudio": true
+    },
+    {
+      "id": "02-blue-eye.mp4",
+      "title": "02-blue-eye",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/yayiji/Files@main/clips-20mb/02-blue-eye.mp4",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/yayiji/Files@main/clips-20mb/covers/02-blue-eye.mp4.jpg",
+      "durationSeconds": 134.889,
+      "width": 1280,
+      "height": 720,
+      "sizeBytes": 18472227,
+      "videoCodec": "h264",
+      "hasAudio": true
+    },
+    {
+      "id": "03-coco.mp4",
+      "title": "03-coco",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/yayiji/Files@main/clips-20mb/03-coco.mp4",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/yayiji/Files@main/clips-20mb/covers/03-coco.mp4.jpg",
+      "durationSeconds": 131.817,
+      "width": 1920,
+      "height": 800,
+      "sizeBytes": 18087955,
+      "videoCodec": "h264",
+      "hasAudio": true
+    },
+    {
+      "id": "04-puss-in-boots.mp4",
+      "title": "04-puss-in-boots",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/yayiji/Files@main/clips-20mb/04-puss-in-boots.mp4",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/yayiji/Files@main/clips-20mb/covers/04-puss-in-boots.mp4.jpg",
+      "durationSeconds": 86.003,
+      "width": 1920,
+      "height": 804,
+      "sizeBytes": 18049791,
+      "videoCodec": "h264",
+      "hasAudio": true
+    },
+    {
+      "id": "05-blue-eye.mp4",
+      "title": "05-blue-eye",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/yayiji/Files@main/clips-20mb/05-blue-eye.mp4",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/yayiji/Files@main/clips-20mb/covers/05-blue-eye.mp4.jpg",
+      "durationSeconds": 85.823,
+      "width": 1280,
+      "height": 720,
+      "sizeBytes": 10348862,
+      "videoCodec": "h264",
+      "hasAudio": true
+    },
+    {
+      "id": "06-kung-fu-panda.mp4",
+      "title": "06-kung-fu-panda",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/yayiji/Files@main/clips-20mb/06-kung-fu-panda.mp4",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/yayiji/Files@main/clips-20mb/covers/06-kung-fu-panda.mp4.jpg",
+      "durationSeconds": 37.46,
+      "width": 1280,
+      "height": 544,
+      "sizeBytes": 8578907,
+      "videoCodec": "h264",
+      "hasAudio": true
+    }
+  ]
+}
